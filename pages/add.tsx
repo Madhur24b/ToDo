@@ -110,4 +110,7 @@ export default function AddPage() {
       </main>
     </>
   );
+  );
 }
+
+
